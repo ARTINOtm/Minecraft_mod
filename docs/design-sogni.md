@@ -61,7 +61,16 @@
 ## 6. Il suono
 
 - **Dischi musicali:** suonano **lentissimi e gravi** (in Minecraft abbassare il tono rallenta anche la velocità: è esattamente l'effetto voluto).
-- _Da decidere:_ silenzio totale e eco dei passi (proposti ma non ancora scelti).
+- **Niente silenzio totale né eco dei passi** (scartati).
+- **Musica di sottofondo favolosa e mistica** (fonte da decidere, vedi sezione 6b).
+
+## 6b. La musica del sogno — opzioni
+
+| Opzione | Come | Pro | Contro |
+|---|---|---|---|
+| **A. Musica generata in gioco** | La mod compone dal vivo note lente con gli strumenti di Minecraft (campana, carillon, arpa), con toni bassi e pause lunghe | Gratis, legalmente pulita, unica, non si ripete mai | Suono più "minimale" |
+| **B. Brano con licenza libera (CC0)** | Un brano mistico preso da siti come OpenGameArt o Freesound | Suono più ricco e orchestrale | Bisogna controllare bene la licenza; si ripete |
+| **C. Musica composta da te** | Con un programma gratuito (es. LMMS o BandLab) | 100% originale, la firma della mod | Richiede tempo e un po' di orecchio |
 
 ## 7. I dettagli sbagliati (tutti)
 
@@ -91,14 +100,16 @@
 
 ## 8. Domande aperte (da decidere)
 
-1. **Il sogno che marcisce** (bello all'inizio, sempre più inquietante più a lungo resti): lo teniamo?
+1. ~~Il sogno che marcisce~~ → scartato.
 2. **Come ci si sveglia?** (cadere dal bordo riporta al letto, quindi serve un altro modo: es. dormire nel letto del sogno, dopo un tempo fisso, all'alba che non arriva mai...)
 3. ~~Il bordo del sogno~~ → deciso (vedi 1b).
-4. **Silenzio totale ed eco dei passi:** sì o no?
-5. **La Presenza** (un tuo eco che ti osserva da lontano): sì, no, o nella versione 2?
+4. ~~Silenzio totale ed eco dei passi~~ → scartati, al loro posto musica mistica.
+5. ~~La Presenza~~ → rimandata alla versione 2.
+6. **Fonte della musica:** A, B o C (vedi 6b)?
 
 ## 9. Strati futuri (versione 2+)
 
+- La Presenza: un tuo eco che ti osserva da lontano e sparisce se lo guardi.
 - Echi dei ricordi (momenti importanti rivissuti come fantasmi).
 - Cielo di stelle-ricordo (remix delle costellazioni).
 - Cielo specchiato con la base capovolta.
