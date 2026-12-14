@@ -7,9 +7,26 @@
 
 ## 1. Come si entra e come funziona il sogno
 
-- Quando il giocatore dorme, entra in una **dimensione del sogno**: una copia della zona intorno al letto (raggio indicativo: 64 blocchi).
+- **Appena il giocatore si addormenta**, si "risveglia" subito nella **dimensione del sogno**, sdraiato sullo stesso letto.
+- Il sogno è una copia della zona intorno al letto, con **raggio di 150 blocchi** (area di circa 300 × 300 blocchi).
 - **Niente di ciò che succede nel sogno resta nel mondo reale**: blocchi rotti, oggetti spostati, tutto sparisce al risveglio.
-- _Da decidere:_ cosa c'è oltre il bordo della zona copiata (vedi "Domande aperte").
+
+### Nota tecnica sul raggio di 150 blocchi
+- Copiare tutto in un colpo sarebbe pesante (circa 360 chunk). Soluzione: **copia "pigra"**, cioè ogni chunk del sogno viene copiato dal mondo reale solo quando il giocatore si avvicina abbastanza da vederlo.
+- Così il sogno si apre subito e il raggio di 150 blocchi non è un problema.
+
+## 1b. Il bordo del sogno (niente claustrofobia)
+
+- **Nebbia viola lontana**: il bordo non si vede mai, il mondo sembra infinito.
+- **Avvertimento** (da circa 130 blocchi dal letto): il terreno inizia a tremare con piccole particelle e suoni sordi. È un segnale onesto, non una trappola.
+- **Oltre i 150 blocchi**: i blocchi sotto i piedi del giocatore **cadono nel vuoto** e il giocatore precipita.
+- **Atterraggio**: il giocatore cade **dritto sul suo letto** nel sogno, senza danni.
+- **Il cartello**: accanto al letto compare un cartello. La frase cambia a ogni caduta, sempre più inquietante:
+  1. "Dove vai? Non è finita qui."
+  2. "Di nuovo?"
+  3. "Il letto ti aspetta sempre."
+  4. "Smetti di scappare."
+- Il cartello (come tutto il resto) non esiste nel mondo reale.
 
 ## 2. Il cielo e la luce
 
@@ -75,8 +92,8 @@
 ## 8. Domande aperte (da decidere)
 
 1. **Il sogno che marcisce** (bello all'inizio, sempre più inquietante più a lungo resti): lo teniamo?
-2. **Come ci si sveglia?** (es. trovare il letto, cadere nel vuoto, dopo un tempo fisso)
-3. **Il bordo del sogno:** cosa c'è oltre i 64 blocchi? (vuoto, nebbia viola, terreno che si sfalda)
+2. **Come ci si sveglia?** (cadere dal bordo riporta al letto, quindi serve un altro modo: es. dormire nel letto del sogno, dopo un tempo fisso, all'alba che non arriva mai...)
+3. ~~Il bordo del sogno~~ → deciso (vedi 1b).
 4. **Silenzio totale ed eco dei passi:** sì o no?
 5. **La Presenza** (un tuo eco che ti osserva da lontano): sì, no, o nella versione 2?
 
